@@ -1,50 +1,75 @@
 {
-  "generated_at": "2026-12-16T08:13:54.271Z",
-  "refresh_status": "partial",
+  "generated_at": "2026-12-16T20:33:26.133Z",
+  "refresh_status": "success",
   "symbols": {
     "GME": {
       "latest": {
-        "fetched_at": "2026-12-16T08:13:55.569Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[GME] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:27.569Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
           "combined_score": 23,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 30,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:13:55.569Z"
+          "latest_snapshot_score": 16,
+          "market_history_score": 37,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:27.569Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
-          "interpretation": "neutral",
+          "stock_return_1d": 0.016,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": 0.0039,
+          "stock_return_5d": -0.1721,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": -0.1337,
+          "interpretation": "underperforming",
           "data_quality": "computed_from_market_history"
         },
         "news_count": 10,
         "candidate_news_count": 20,
-        "relevant_news_count": 15,
-        "unique_relevant_news_count": 15,
+        "relevant_news_count": 16,
+        "unique_relevant_news_count": 16,
         "duplicate_news_count": 0,
         "published_news_count": 10,
-        "excluded_news_count": 5,
+        "excluded_news_count": 4,
         "items": [
+          {
+            "id": "144642973",
+            "headline": "Investors Heavily Search GameStop Corp. (GME): Here is What You Need to Know",
+            "url": "https://finnhub.io/api/news?id=0281219d465678051bdce38a33ad4892235a6c4d66e87a2c43c37f35a1f5372e",
+            "published_at": "2026-12-16T13:00:04+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "GME",
+              "GameStop"
+            ]
+          },
           {
             "id": "144627203",
             "headline": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
             "url": "https://finnhub.io/api/news?id=4f2b5f8cf5d3387e9a46e7400ebf0ada51c64dacd2035b0530dc34311946c760",
             "published_at": "2026-12-15T21:24:01+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "GameStop"
+            ]
+          },
+          {
+            "id": "144640722",
+            "headline": "GameStop Stock Bounces From Oversold Levels: What's Going On?",
+            "url": "https://finnhub.io/api/news?id=b51f11b3ae68bdfb7279d30bd269925687acb10d6c990886a07a8b3d14e3e887",
+            "published_at": "2026-12-15T13:52:34+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -143,41 +168,23 @@
             "matched_terms": [
               "GameStop"
             ]
-          },
-          {
-            "id": "144602142",
-            "headline": "GameStop's 600 Million Share Sale Plan Puts The eBay Takeover Back In Play",
-            "url": "https://finnhub.io/api/news?id=d1bcdc1809ba8b9b1b268e58744b338023d103184a7006dec4fef75f11055519",
-            "published_at": "2026-12-14T09:23:53+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "GameStop"
-            ]
-          },
-          {
-            "id": "144593401",
-            "headline": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
-            "url": "https://finnhub.io/api/news?id=ddb652c17b9b53ea25b868ca5541103692f2595bc18b5b2dac349ef0acab1c0b",
-            "published_at": "2026-12-14T07:50:02+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "GameStop"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:13:55.569Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[GME] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:27.569Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:27.569Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 23,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:13:55.569Z",
           "refresh_status": "partial",
@@ -237,62 +244,50 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:31.136Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 29,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "TSLA": {
       "latest": {
-        "fetched_at": "2026-12-16T08:13:57.551Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[TSLA] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:30.925Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 18,
+          "combined_score": 19,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
+          "latest_snapshot_score": 19,
           "market_history_score": 21,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:13:57.551Z"
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:30.925Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
-          "interpretation": "neutral",
+          "stock_return_1d": 0.0002,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": -0.0119,
+          "stock_return_5d": 0.0494,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": 0.0878,
+          "interpretation": "outperforming",
           "data_quality": "computed_from_market_history"
         },
         "news_count": 10,
         "candidate_news_count": 20,
-        "relevant_news_count": 12,
-        "unique_relevant_news_count": 12,
+        "relevant_news_count": 14,
+        "unique_relevant_news_count": 14,
         "duplicate_news_count": 0,
         "published_news_count": 10,
-        "excluded_news_count": 8,
+        "excluded_news_count": 6,
         "items": [
           {
-            "id": "144632548",
-            "headline": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-            "url": "https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595",
-            "published_at": "2026-12-16T01:11:02+00:00",
+            "id": "144644959",
+            "headline": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+            "url": "https://finnhub.io/api/news?id=f4999056ddcf244d0ffa950464054d29d11aca8f193d142200d1c81f832533ac",
+            "published_at": "2026-12-16T19:00:59+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -302,10 +297,10 @@
             ]
           },
           {
-            "id": "144627904",
-            "headline": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
-            "url": "https://finnhub.io/api/news?id=f6ed9b2ddc2a3f3cee005a64d948e1b8bfc1194da50ee54418f5cd7cb74eced2",
-            "published_at": "2026-12-15T22:39:11+00:00",
+            "id": "144645001",
+            "headline": "Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter",
+            "url": "https://finnhub.io/api/news?id=75a53112d6ce14e7b529a2c25450e06cba891de46a9daae32f3bc7b23027e943",
+            "published_at": "2026-12-16T18:35:50+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -315,24 +310,10 @@
             ]
           },
           {
-            "id": "144627905",
-            "headline": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=5d93d7ff995df76193a9330b3b3550861b2d484217de65cbd9be6bc2d34c841f",
-            "published_at": "2026-12-15T21:45:04+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "TSLA",
-              "Tesla"
-            ]
-          },
-          {
-            "id": "144626996",
-            "headline": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
-            "url": "https://finnhub.io/api/news?id=f15ad81caeb7669475137fc035ab7a26a960e0aa69b960814f35b17dc9360bfb",
-            "published_at": "2026-12-15T21:20:45+00:00",
+            "id": "144645002",
+            "headline": "Tesla’s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
+            "url": "https://finnhub.io/api/news?id=8db8cdbc861dc7f14bd0ac31e0a7a816f70eda37826a868bf7012d736331f48f",
+            "published_at": "2026-12-16T18:09:54+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -342,10 +323,10 @@
             ]
           },
           {
-            "id": "144626997",
-            "headline": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-            "url": "https://finnhub.io/api/news?id=55dbea9413c456698488bd89e4d14edb238f58c742b3c7ef5e8a301b59c9c3fc",
-            "published_at": "2026-12-15T21:15:01+00:00",
+            "id": "144643753",
+            "headline": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
+            "url": "https://finnhub.io/api/news?id=398d400dbc3b9449fec8c5cd51ba1c72d25ac316a4c2b3178924e195904b8979",
+            "published_at": "2026-12-16T17:06:56+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -355,10 +336,10 @@
             ]
           },
           {
-            "id": "144626998",
-            "headline": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
-            "url": "https://finnhub.io/api/news?id=526c77a3165723d08fc2855af611b459dcc799e9dd99821775ab9a9b1d08ac2b",
-            "published_at": "2026-12-15T20:19:30+00:00",
+            "id": "144643805",
+            "headline": "Tesla Stocks Edge Lower as EU Assisted-Driving Approval Awaits Final Publication",
+            "url": "https://finnhub.io/api/news?id=603fedd5499c628b76dc575d5a52a411a1aab0ce642bc15fe92a63c9c7fda44e",
+            "published_at": "2026-12-16T16:42:35+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -368,10 +349,10 @@
             ]
           },
           {
-            "id": "144625762",
-            "headline": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
-            "url": "https://finnhub.io/api/news?id=2e4354b64376e37e5abded9e4e311125cb58f2af347cdc1766b18c3afe4b77db",
-            "published_at": "2026-12-15T19:39:13+00:00",
+            "id": "144643806",
+            "headline": "Tesla applies for driverless testing permit in California",
+            "url": "https://finnhub.io/api/news?id=8efefe5aa4c2300ba17f76ff61db4a270545f64757071f892ed10b29e4c08d94",
+            "published_at": "2026-12-16T16:17:36+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -381,10 +362,10 @@
             ]
           },
           {
-            "id": "144625764",
-            "headline": "Michael Burry doubles down on BYD as Tesla faces new questions",
-            "url": "https://finnhub.io/api/news?id=0e918a2178323fac76e67adf8f339e932e076a3fa841ae6bf8416e15bfbd68ec",
-            "published_at": "2026-12-15T18:33:00+00:00",
+            "id": "144643807",
+            "headline": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
+            "url": "https://finnhub.io/api/news?id=9fc2b5f4ccee8904a688893bfd4a78293793e683755f948ab2ff5d8f9055b523",
+            "published_at": "2026-12-16T16:03:11+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -394,10 +375,10 @@
             ]
           },
           {
-            "id": "144625765",
-            "headline": "Tesla Stocks Climb 3.51% After EU Member States Back Assisted Driving Bloc-Wide",
-            "url": "https://finnhub.io/api/news?id=bafcdfe5b792a3534cee4cb2820e1f9d0666dfec9cbfc8aeb434abd5b34f1a8d",
-            "published_at": "2026-12-15T18:24:03+00:00",
+            "id": "144642401",
+            "headline": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
+            "url": "https://finnhub.io/api/news?id=da22e42d5427935567bab450e20abe3154445864e2d8d3c8961c8a5ee34a9bee",
+            "published_at": "2026-12-16T15:34:51+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -407,26 +388,47 @@
             ]
           },
           {
-            "id": "144625766",
-            "headline": "Is Tryg (CPSE:TRYG) A Bargain On Its Tesla Insurance Discount Move?",
-            "url": "https://finnhub.io/api/news?id=3526e046082c05eff13dff08dd57ed82273b099140f0cae3f96332e1f2a4de5d",
-            "published_at": "2026-12-15T18:11:16+00:00",
+            "id": "144642402",
+            "headline": "Musk Says FSD Is “Probably Approved in the UK” by Early March. Tesla’s Software Revenue Could Get a New Market",
+            "url": "https://finnhub.io/api/news?id=2181048422f768e8377a4504eba6fce19a77df736b6cfb98eadb5ba9c93e41e4",
+            "published_at": "2026-12-16T15:30:29+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
               "Tesla"
+            ]
+          },
+          {
+            "id": "144643731",
+            "headline": "Company News for Dec 16, 2026",
+            "url": "https://finnhub.io/api/news?id=c94f3b40b64e4e586e285062a651381cfa0e0366966a15a85f1456e76094d959",
+            "published_at": "2026-12-16T15:27:00+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_summary",
+            "matched_terms": [
+              "TSLA"
             ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:13:57.551Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[TSLA] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:30.925Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:30.925Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 19,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:13:57.551Z",
           "refresh_status": "partial",
@@ -486,62 +488,50 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:33.248Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 20,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "AAPL": {
       "latest": {
-        "fetched_at": "2026-12-16T08:13:58.568Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[AAPL] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:32.065Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 17,
+          "combined_score": 20,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 18,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:13:58.568Z"
+          "latest_snapshot_score": 16,
+          "market_history_score": 29,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:32.065Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
+          "stock_return_1d": -0.0054,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": -0.0175,
+          "stock_return_5d": -0.0749,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": -0.0365,
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
         "news_count": 10,
         "candidate_news_count": 20,
-        "relevant_news_count": 10,
-        "unique_relevant_news_count": 10,
+        "relevant_news_count": 11,
+        "unique_relevant_news_count": 11,
         "duplicate_news_count": 0,
         "published_news_count": 10,
-        "excluded_news_count": 10,
+        "excluded_news_count": 9,
         "items": [
           {
-            "id": "144630943",
-            "headline": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
-            "url": "https://finnhub.io/api/news?id=008056fa1580aefeb4ee29c9d628f6d0d28e7d763a8a5724aa0559abc937e96e",
-            "published_at": "2026-12-16T00:57:41+00:00",
+            "id": "144644901",
+            "headline": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
+            "url": "https://finnhub.io/api/news?id=71454c134fab9d26dd50d82c282861c35c3498f2649f0e51f3559a0d098b8aeb",
+            "published_at": "2026-12-16T19:45:54+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -551,10 +541,10 @@
             ]
           },
           {
-            "id": "144634416",
-            "headline": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
-            "url": "https://finnhub.io/api/news?id=c2dd5c48e145379871fe8fac968528357e9206533025f6562b6a2db8348affa2",
-            "published_at": "2026-12-15T23:49:02+00:00",
+            "id": "144644903",
+            "headline": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
+            "url": "https://finnhub.io/api/news?id=ab548c85111bc75bde1c683d703023e17cebec16126c19c7e3afd7996d149b1d",
+            "published_at": "2026-12-16T19:39:59+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -564,10 +554,10 @@
             ]
           },
           {
-            "id": "144627642",
-            "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
-            "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3",
-            "published_at": "2026-12-15T23:00:00+00:00",
+            "id": "144644673",
+            "headline": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+            "url": "https://finnhub.io/api/news?id=a180212422e142e3872cd795688946116e8f3f6bd43f80e52eb4d0f57c8915d8",
+            "published_at": "2026-12-16T18:31:13+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -577,10 +567,10 @@
             ]
           },
           {
-            "id": "144637375",
-            "headline": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
-            "url": "https://finnhub.io/api/news?id=213462a34fafaae655e9e3f553444fd991e009b872e33268f519c1b01299aee7",
-            "published_at": "2026-12-15T22:05:24+00:00",
+            "id": "144644660",
+            "headline": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top",
+            "url": "https://finnhub.io/api/news?id=5fb8e05540dea077bb0625a06338eb3cef5f8774fc1b774418f1c3d18692e60e",
+            "published_at": "2026-12-16T18:14:56+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -590,24 +580,10 @@
             ]
           },
           {
-            "id": "144627845",
-            "headline": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-            "url": "https://finnhub.io/api/news?id=5b4bee5f2ef353a6ea1362d4f4836457aa194d007ea98709e8cc589da2971c22",
-            "published_at": "2026-12-15T21:45:04+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "AAPL",
-              "Apple"
-            ]
-          },
-          {
-            "id": "144626928",
-            "headline": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-            "url": "https://finnhub.io/api/news?id=fb49667dfc5befbdafb86c6219b903dea777dceead9fb7ec4df051dc2cdbf143",
-            "published_at": "2026-12-15T21:33:36+00:00",
+            "id": "144644662",
+            "headline": "Why Apple's $8.5 Billion Deal Matters for Micron",
+            "url": "https://finnhub.io/api/news?id=fa6ce530bec362408fd44f06e9f4a96af4a971572c07fb491055c741b903c4ee",
+            "published_at": "2026-12-16T18:14:10+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -617,10 +593,10 @@
             ]
           },
           {
-            "id": "144626930",
-            "headline": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-            "url": "https://finnhub.io/api/news?id=6fa29a2d92521af0b41da50c7ad4bda5eb24077386b230cacd1d196b99fab339",
-            "published_at": "2026-12-15T20:53:50+00:00",
+            "id": "144644663",
+            "headline": "Micron Stock Soars After Apple Deal Promises Billions in Memory Chip Orders",
+            "url": "https://finnhub.io/api/news?id=469c26a4feb89edd4e4e1095cf70e6348092bb86d7aa9b2bf1205a6c1853019f",
+            "published_at": "2026-12-16T18:08:04+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -630,10 +606,10 @@
             ]
           },
           {
-            "id": "144625670",
-            "headline": "Apple Stocks Move Lower While First Houston-Built Mac Minis Ship",
-            "url": "https://finnhub.io/api/news?id=b61e107ef6cc62a0abbc5072f5fe10139c34ab36783bc400c79ac3197321a73d",
-            "published_at": "2026-12-15T19:01:04+00:00",
+            "id": "144644655",
+            "headline": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+            "url": "https://finnhub.io/api/news?id=764a6fec775d5a81d8d59d6eebbc51c0e7852d3d1a943186dd309fa11c6ec68e",
+            "published_at": "2026-12-16T18:06:52+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -643,24 +619,36 @@
             ]
           },
           {
-            "id": "144625671",
-            "headline": "What Is Apple (AAPL) Planning With Six IPhones, Smart Glasses And Houston Assembly?",
-            "url": "https://finnhub.io/api/news?id=4a15425408282a5e4a27f4f5a9e775abdfc25698048a16b0728ee95ab1dc69b2",
-            "published_at": "2026-12-15T18:07:40+00:00",
+            "id": "144644665",
+            "headline": "Micron to Supply Apple With US-Made Advanced Memory Chip Under $8.5 Billion Deal",
+            "url": "https://finnhub.io/api/news?id=620bb2396a6c70ae6402caf504bb3f555daaf7a729bcaea05ef191db353c9cf0",
+            "published_at": "2026-12-16T18:00:12+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
-              "AAPL",
               "Apple"
             ]
           },
           {
-            "id": "144625672",
-            "headline": "RoyaLand (RLNDF) Extends Its Mobile Lineup on Apple Devices With Regalia: Crazy 8 Card Game",
-            "url": "https://finnhub.io/api/news?id=8123cc2560c38a52aebfb2dfc1dc68e1ed37faf71f5e2d51991d584c7c131883",
-            "published_at": "2026-12-15T18:00:00+00:00",
+            "id": "144644666",
+            "headline": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+            "url": "https://finnhub.io/api/news?id=df0396f4b3e8b2c960413480cc0c0f28f1c6e9d2388260414807a452f3cdc567",
+            "published_at": "2026-12-16T17:57:31+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Apple"
+            ]
+          },
+          {
+            "id": "144644668",
+            "headline": "Apple Crashed 8% Over a Month: 30% Gains Lie Ahead Per This Team of Pro Analysts",
+            "url": "https://finnhub.io/api/news?id=3124f7f4518a20de927c7b29b68dc79a15df092d0c98c07e1625f4c71e3ca388",
+            "published_at": "2026-12-16T17:53:32+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -671,12 +659,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:13:58.568Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[AAPL] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:32.065Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:32.065Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 20,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:13:58.568Z",
           "refresh_status": "partial",
@@ -736,46 +732,34 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:34.210Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 20,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "AMC": {
       "latest": {
-        "fetched_at": "2026-12-16T08:13:59.629Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[AMC] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:33.552Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 26,
+          "combined_score": 31,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 36,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:13:59.629Z"
+          "latest_snapshot_score": 38,
+          "market_history_score": 38,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:33.552Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
+          "stock_return_1d": -0.0982,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": -0.1103,
+          "stock_return_5d": -0.0224,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": 0.016,
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
@@ -919,12 +903,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:13:59.629Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[AMC] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:33.552Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:33.552Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 31,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:13:59.629Z",
           "refresh_status": "partial",
@@ -984,76 +976,50 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:35.088Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 30,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "NVDA": {
       "latest": {
-        "fetched_at": "2026-12-16T08:14:00.501Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[NVDA] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:35.515Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 17,
+          "combined_score": 16,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 18,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:14:00.501Z"
+          "latest_snapshot_score": 19,
+          "market_history_score": 15,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:35.515Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
+          "stock_return_1d": 0.0334,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": 0.0213,
+          "stock_return_5d": -0.0724,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": -0.034,
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
         "news_count": 10,
         "candidate_news_count": 20,
-        "relevant_news_count": 16,
-        "unique_relevant_news_count": 16,
+        "relevant_news_count": 14,
+        "unique_relevant_news_count": 14,
         "duplicate_news_count": 0,
         "published_news_count": 10,
-        "excluded_news_count": 4,
+        "excluded_news_count": 6,
         "items": [
           {
-            "id": "144637875",
-            "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-            "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
-            "published_at": "2026-12-16T07:44:36+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "NVDA",
-              "NVIDIA"
-            ]
-          },
-          {
-            "id": "144637876",
-            "headline": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
-            "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
-            "published_at": "2026-12-16T07:27:21+00:00",
+            "id": "144644912",
+            "headline": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+            "url": "https://finnhub.io/api/news?id=00f2c57c390183497c5c6646d0029e950454cf9f781a5dff2bd83c079b398080",
+            "published_at": "2026-12-16T19:47:34+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1063,10 +1029,10 @@
             ]
           },
           {
-            "id": "144637869",
-            "headline": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-            "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
-            "published_at": "2026-12-16T07:00:00+00:00",
+            "id": "144644936",
+            "headline": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
+            "url": "https://finnhub.io/api/news?id=c4c1115895835f5337656df5c1b1d9a5cb9edd7ad77eb43ec1834e33b887a4dc",
+            "published_at": "2026-12-16T19:36:41+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1076,10 +1042,36 @@
             ]
           },
           {
-            "id": "144637879",
-            "headline": "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
-            "url": "https://finnhub.io/api/news?id=c9ff2ecbaafabb1b001747acf1f83cbdb6f14cbd87131952b1206159491cd116",
-            "published_at": "2026-12-16T06:12:55+00:00",
+            "id": "144644938",
+            "headline": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
+            "url": "https://finnhub.io/api/news?id=e72842997359fc2d6b998e3651118c588820f3adc6c478971fbbdee4040e3e7a",
+            "published_at": "2026-12-16T19:25:01+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "NVIDIA"
+            ]
+          },
+          {
+            "id": "144644939",
+            "headline": "Musk: Agents Will Use “1000X More Tokens Than Humans” Within 2 to 3 Years. That’s Great News for Nvidia",
+            "url": "https://finnhub.io/api/news?id=1d6e2a71a4199a71a53a24771ba0187c99d51de93ed0e2e1606de55f84552457",
+            "published_at": "2026-12-16T19:18:31+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "NVIDIA"
+            ]
+          },
+          {
+            "id": "144644935",
+            "headline": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+            "url": "https://finnhub.io/api/news?id=2c9f694a1b454b285fbf52264fda82da1ad7d3f2e0e593392c2f9021ccc81165",
+            "published_at": "2026-12-16T19:17:12+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1089,10 +1081,10 @@
             ]
           },
           {
-            "id": "144637878",
-            "headline": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
-            "url": "https://finnhub.io/api/news?id=b65e2c65bc57374cdac09adf689f6596b9acdb323ec7c0f8c0e4bbc798912e24",
-            "published_at": "2026-12-16T05:43:59+00:00",
+            "id": "144644941",
+            "headline": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks",
+            "url": "https://finnhub.io/api/news?id=b7d4bf25e87f0d685876b4b83e39444b2c970d5d52ea03d21306c1300d2f2fa7",
+            "published_at": "2026-12-16T18:58:45+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1102,10 +1094,10 @@
             ]
           },
           {
-            "id": "144637377",
-            "headline": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
-            "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3",
-            "published_at": "2026-12-16T05:20:02+00:00",
+            "id": "144644942",
+            "headline": "New York Attorney General Letitia James opened probe into Nvidia",
+            "url": "https://finnhub.io/api/news?id=55365590717c0861f4c23e0fb81c3463d9aaf553008b3f76f45f31fc563092a1",
+            "published_at": "2026-12-16T18:57:50+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1115,10 +1107,10 @@
             ]
           },
           {
-            "id": "144637378",
-            "headline": "Bank of America aggressively revamps Nvidia stock target for 2027",
-            "url": "https://finnhub.io/api/news?id=dcf145e96f3193921f619e197281a1c43169c449d1ad36d753c894db3461c221",
-            "published_at": "2026-12-16T05:03:00+00:00",
+            "id": "144644943",
+            "headline": "Nvidia's $200 Million Chip Heist Exposes Growing AI Risk",
+            "url": "https://finnhub.io/api/news?id=58bc52b9c96e45ee8a367def759d84a6525d15637096621a110e4d68a035dac2",
+            "published_at": "2026-12-16T18:54:23+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1128,23 +1120,10 @@
             ]
           },
           {
-            "id": "144636600",
-            "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-            "url": "https://finnhub.io/api/news?id=1f17fcc0a30d6c188fb2962d845ccaf4797f20c27cc199bceafbd63f94f08094",
-            "published_at": "2026-12-16T04:50:25+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "NVDA"
-            ]
-          },
-          {
-            "id": "144637380",
-            "headline": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-            "url": "https://finnhub.io/api/news?id=ad31b9ea9710f9e8dc5af25ec77c2ed60524ee570d24b9c74205e6bd2106eda7",
-            "published_at": "2026-12-16T04:45:32+00:00",
+            "id": "144644675",
+            "headline": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
+            "url": "https://finnhub.io/api/news?id=1e1d8c5683c3149bc8dacb993b48325c97b218cfc926d418b38d312542f0f879",
+            "published_at": "2026-12-16T18:48:54+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1154,10 +1133,10 @@
             ]
           },
           {
-            "id": "144637381",
-            "headline": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-            "url": "https://finnhub.io/api/news?id=0afb2544d1787060b42976608103f10db5675c5656542219fe9fcef460d263bd",
-            "published_at": "2026-12-16T04:30:00+00:00",
+            "id": "144644945",
+            "headline": "Best’s Special Report: Scrutiny on Nvidia Illustrates the Importance of Enterprise Risk Management Practices",
+            "url": "https://finnhub.io/api/news?id=68f927d0f69f44fe8471a632bdce1325e8d1abca7035c53f568eb9757c8fe7bf",
+            "published_at": "2026-12-16T18:45:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1168,12 +1147,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:14:00.501Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[NVDA] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:35.515Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:35.515Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 16,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:14:00.501Z",
           "refresh_status": "partial",
@@ -1233,75 +1220,102 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:36.146Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 16,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "MSFT": {
       "latest": {
-        "fetched_at": "2026-12-16T08:14:01.366Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[MSFT] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:37.033Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 20,
+          "combined_score": 21,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 24,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:14:01.366Z"
+          "latest_snapshot_score": 16,
+          "market_history_score": 30,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:37.033Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
+          "stock_return_1d": 0.0039,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": -0.0082,
+          "stock_return_5d": -0.0742,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": -0.0358,
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
-        "news_count": 9,
+        "news_count": 8,
         "candidate_news_count": 20,
-        "relevant_news_count": 9,
-        "unique_relevant_news_count": 9,
+        "relevant_news_count": 8,
+        "unique_relevant_news_count": 8,
         "duplicate_news_count": 0,
-        "published_news_count": 9,
-        "excluded_news_count": 11,
+        "published_news_count": 8,
+        "excluded_news_count": 12,
         "items": [
           {
-            "id": "144637873",
-            "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-            "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
-            "published_at": "2026-12-16T06:03:27+00:00",
+            "id": "144644912",
+            "headline": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+            "url": "https://finnhub.io/api/news?id=00f2c57c390183497c5c6646d0029e950454cf9f781a5dff2bd83c079b398080",
+            "published_at": "2026-12-16T19:47:34+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Microsoft"
+            ]
+          },
+          {
+            "id": "144644673",
+            "headline": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+            "url": "https://finnhub.io/api/news?id=a180212422e142e3872cd795688946116e8f3f6bd43f80e52eb4d0f57c8915d8",
+            "published_at": "2026-12-16T18:31:13+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_summary",
+            "matched_terms": [
+              "Microsoft"
+            ]
+          },
+          {
+            "id": "144644668",
+            "headline": "Apple Crashed 8% Over a Month: 30% Gains Lie Ahead Per This Team of Pro Analysts",
+            "url": "https://finnhub.io/api/news?id=3124f7f4518a20de927c7b29b68dc79a15df092d0c98c07e1625f4c71e3ca388",
+            "published_at": "2026-12-16T17:53:32+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_summary",
+            "matched_terms": [
+              "Microsoft"
+            ]
+          },
+          {
+            "id": "144643702",
+            "headline": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
+            "url": "https://finnhub.io/api/news?id=41f3a89cab0317f379f4353f6a07ebaa22831d7e7827e61a7bcd398cf82b486f",
+            "published_at": "2026-12-16T17:19:00+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_summary",
             "matched_terms": [
               "MSFT"
             ]
           },
           {
-            "id": "144637376",
-            "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-            "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539",
-            "published_at": "2026-12-16T05:40:00+00:00",
+            "id": "144643722",
+            "headline": "What Does Oracle (ORCL) Reselling A GPU Cluster So Quickly Say About AI Demand?",
+            "url": "https://finnhub.io/api/news?id=ea9f72695e7bbcb17aea996558d7888bede1bcbe2d5f49c4093cbe74a9e8a341",
+            "published_at": "2026-12-16T17:10:35+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1311,10 +1325,10 @@
             ]
           },
           {
-            "id": "144627642",
-            "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
-            "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3",
-            "published_at": "2026-12-15T23:00:00+00:00",
+            "id": "144643723",
+            "headline": "Slalom Closes 2026 with 10 Partner of the Year Awards and more than 60 Recognitions Worldwide",
+            "url": "https://finnhub.io/api/news?id=8066375d0d9eacacae8ca07e502dacf2856c7b493ac91eba499bdf1a19f164a9",
+            "published_at": "2026-12-16T17:00:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1324,92 +1338,48 @@
             ]
           },
           {
-            "id": "144632156",
-            "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-            "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
-            "published_at": "2026-12-15T22:39:16+00:00",
+            "id": "144643724",
+            "headline": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
+            "url": "https://finnhub.io/api/news?id=a536c99d2756f50408b394fcce405fa8e402aefdb12a1d14428314c89809951a",
+            "published_at": "2026-12-16T16:33:10+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Microsoft"
-            ]
-          },
-          {
-            "id": "144627643",
-            "headline": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-            "url": "https://finnhub.io/api/news?id=908b6aa672eacd2f92339043e46b8696640380b67409b6d179aa5085cf7fd245",
-            "published_at": "2026-12-15T22:30:00+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Microsoft"
-            ]
-          },
-          {
-            "id": "144627647",
-            "headline": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-            "url": "https://finnhub.io/api/news?id=851da5e7c5869b5212e881524661f40e5cd162790710c62770532ac9c0ae5879",
-            "published_at": "2026-12-15T21:53:50+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Microsoft"
-            ]
-          },
-          {
-            "id": "144627648",
-            "headline": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
-            "url": "https://finnhub.io/api/news?id=12e630346c435347709f2681ad106867e5f6da3f9f08aab1dc5d81ef9ab369e2",
-            "published_at": "2026-12-15T21:45:02+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
+            "relevance_basis": "issuer_term_in_summary",
             "matched_terms": [
               "MSFT",
               "Microsoft"
             ]
           },
           {
-            "id": "144626943",
-            "headline": "Microsoft Copilot hits 80M weekly users, more than doubling YoY",
-            "url": "https://finnhub.io/api/news?id=415ea32048a12137a641d7d8deb47b9f4fea274d53f1528bc789299785f2cda0",
-            "published_at": "2026-12-15T21:13:22+00:00",
+            "id": "144643719",
+            "headline": "Thrive Investigates More Than 70,000 Endpoints in Three Days to Protect Customers During NemesIIS Attacks",
+            "url": "https://finnhub.io/api/news?id=81ac63b968c70631aea484ccc97d97a34ab08f7f3040ab4369b67e29c59d4d62",
+            "published_at": "2026-12-16T16:10:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Microsoft"
-            ]
-          },
-          {
-            "id": "144626930",
-            "headline": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-            "url": "https://finnhub.io/api/news?id=6fa29a2d92521af0b41da50c7ad4bda5eb24077386b230cacd1d196b99fab339",
-            "published_at": "2026-12-15T20:53:50+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
+            "relevance_basis": "issuer_term_in_summary",
             "matched_terms": [
               "Microsoft"
             ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:14:01.366Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[MSFT] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:37.033Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:37.033Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 21,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:14:01.366Z",
           "refresh_status": "partial",
@@ -1469,102 +1439,77 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:37.062Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 23,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "META": {
       "latest": {
-        "fetched_at": "2026-12-16T08:14:02.192Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[META] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:38.167Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
-          "combined_score": 20,
+          "combined_score": 21,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 24,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:14:02.192Z"
+          "latest_snapshot_score": 18,
+          "market_history_score": 30,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:38.167Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
-          "interpretation": "neutral",
+          "stock_return_1d": 0.0305,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": 0.0184,
+          "stock_return_5d": 0.0417,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": 0.0801,
+          "interpretation": "outperforming",
           "data_quality": "computed_from_market_history"
         },
-        "news_count": 10,
+        "news_count": 8,
         "candidate_news_count": 20,
-        "relevant_news_count": 10,
-        "unique_relevant_news_count": 10,
+        "relevant_news_count": 8,
+        "unique_relevant_news_count": 8,
         "duplicate_news_count": 0,
-        "published_news_count": 10,
-        "excluded_news_count": 10,
+        "published_news_count": 8,
+        "excluded_news_count": 12,
         "items": [
           {
-            "id": "144634153",
-            "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
-            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40",
-            "published_at": "2026-12-16T02:56:41+00:00",
+            "id": "144644971",
+            "headline": "Musk: AI Builders With No Investment-Grade Rating or Other Income Have “Little Hope.” Alphabet’s Cash Flow Is a Moat",
+            "url": "https://finnhub.io/api/news?id=342f45fff0f9d4528305dfd4c0e33cf465404c24a099b6ce57587190dfebb171",
+            "published_at": "2026-12-16T19:40:57+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
+            "relevance_basis": "issuer_term_in_summary",
             "matched_terms": [
               "Meta"
             ]
           },
           {
-            "id": "144632800",
-            "headline": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
-            "url": "https://finnhub.io/api/news?id=2d7df7a32191c471acaa4c64134b5a07cf9a6ad2a60493dd70dd8c608b9c0796",
-            "published_at": "2026-12-16T00:48:00+00:00",
+            "id": "144644981",
+            "headline": "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
+            "url": "https://finnhub.io/api/news?id=0a23f8426fa42194eef0767478477882155754a12b766fd274951391a7e6393b",
+            "published_at": "2026-12-16T18:40:46+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_summary",
+            "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
               "Meta",
               "WhatsApp"
             ]
           },
           {
-            "id": "144627880",
-            "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-            "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
-            "published_at": "2026-12-15T22:50:56+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Meta"
-            ]
-          },
-          {
-            "id": "144632156",
-            "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-            "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
-            "published_at": "2026-12-15T22:39:16+00:00",
+            "id": "144643722",
+            "headline": "What Does Oracle (ORCL) Reselling A GPU Cluster So Quickly Say About AI Demand?",
+            "url": "https://finnhub.io/api/news?id=ea9f72695e7bbcb17aea996558d7888bede1bcbe2d5f49c4093cbe74a9e8a341",
+            "published_at": "2026-12-16T17:10:35+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1574,36 +1519,24 @@
             ]
           },
           {
-            "id": "144634156",
-            "headline": "Elon Musk Says the AI Debt Crisis Is ‘Already Here.’ Here’s Why META Stock Is Rising Anyway.",
-            "url": "https://finnhub.io/api/news?id=ed719f0026f18ffb8ef2338bd003bde95a8dbd6b0f0ad596c943730cc528dd87",
-            "published_at": "2026-12-15T21:41:34+00:00",
+            "id": "144643754",
+            "headline": "Meta Platforms Rises 6% in a Month: Should You Buy or Hold the Stock?",
+            "url": "https://finnhub.io/api/news?id=019c031a60783962aa9b032d54b28d5fb20b0cc7f06bb970768f571867fba2a9",
+            "published_at": "2026-12-16T16:47:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
-              "META"
-            ]
-          },
-          {
-            "id": "144626978",
-            "headline": "CoreWeave Slips 3% on a Cheaper $4.3 Billion Loan: Lenders Trust It More Than Shareholders Do",
-            "url": "https://finnhub.io/api/news?id=b47df5f7ad96807971523df1807393192dccaf742f2effaaa787c21411054624",
-            "published_at": "2026-12-15T20:30:11+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_summary",
-            "matched_terms": [
+              "Meta Platforms",
               "Meta"
             ]
           },
           {
-            "id": "144626975",
-            "headline": "Chamath: AI Builders That Aren’t Meta or Google Will “Pay Massively” for Buildout Funding. So Where Does That Leave Oracle?",
-            "url": "https://finnhub.io/api/news?id=49cb2eb26717a74dd93a8b50379aa71c4db2c7a8a6ae10f0fb61613b5ac3c43a",
-            "published_at": "2026-12-15T20:03:25+00:00",
+            "id": "144643773",
+            "headline": "Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development",
+            "url": "https://finnhub.io/api/news?id=dca0a17427f0e39b047839b3ac4a27a3298c7ac167a5c29132187bc17a672f48",
+            "published_at": "2026-12-16T16:44:24+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1613,10 +1546,10 @@
             ]
           },
           {
-            "id": "144626980",
-            "headline": "Meta’s Muse AI Agent Is Gaining Traction—Why Europe Could Be Where It Pays Off",
-            "url": "https://finnhub.io/api/news?id=f2dcb20a7df96b37dc30eb784af8287c9efa2ade2afb4231694197dedf7f3860",
-            "published_at": "2026-12-15T20:00:00+00:00",
+            "id": "144643781",
+            "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+            "url": "https://finnhub.io/api/news?id=99485b47319f3282cdf6ae53225142271c352a801aacab080f6e972c917d1c6e",
+            "published_at": "2026-12-16T15:34:04+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1626,39 +1559,51 @@
             ]
           },
           {
-            "id": "144632813",
-            "headline": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive.",
-            "url": "https://finnhub.io/api/news?id=25ac48220d52bebb11c768cfece071c7d283035e5c49c2389f87cc77652242a1",
-            "published_at": "2026-12-15T19:40:32+00:00",
+            "id": "144642374",
+            "headline": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement",
+            "url": "https://finnhub.io/api/news?id=9d92bd44ac55dc0cf2ed352e627bab0c96966c5db0ed5769fc02254db8c10cb3",
+            "published_at": "2026-12-16T15:12:33+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
+              "META",
+              "Meta Platforms",
               "Meta"
             ]
           },
           {
-            "id": "144626933",
-            "headline": "Meta’s Faustian Bargain Is Getting Expensive",
-            "url": "https://finnhub.io/api/news?id=22a66a8b8f27d1ba1f625f08f279fe5418ca54b0d47eb87f8d29b143f73e9197",
-            "published_at": "2026-12-15T19:08:00+00:00",
+            "id": "144642375",
+            "headline": "Meta Introduces Scroll Break Reminders, Algorithm Controls in US for Teens Using Instagram, Facebook",
+            "url": "https://finnhub.io/api/news?id=09a2cf40eaf869583523ec10e6e57500e0b3e116a777a7e7c26571350d9125d7",
+            "published_at": "2026-12-16T14:28:43+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
-              "Meta"
+              "Meta",
+              "Facebook",
+              "Instagram"
             ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:14:02.192Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[META] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:38.167Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:38.167Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 21,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:14:02.192Z",
           "refresh_status": "partial",
@@ -1718,62 +1663,78 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:37.820Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 26,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "AMZN": {
       "latest": {
-        "fetched_at": "2026-12-16T08:14:02.866Z",
-        "refresh_status": "partial",
-        "fetch_errors": [
-          "market-snapshots: market-snapshots[AMZN] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-        ],
+        "fetched_at": "2026-12-16T20:33:39.347Z",
+        "refresh_status": "success",
+        "fetch_errors": [],
         "summary": {
           "signal_level": "low",
           "combined_score": 16,
           "external_news_score": 15,
-          "latest_snapshot_score": 0,
-          "market_history_score": 16,
-          "data_coverage": "PARTIAL",
-          "interpretation_status": "preliminary",
-          "coverage_note": "部分資料來源無法取得，摘要為初步觀察。",
-          "source_count": 2,
-          "generated_at": "2026-12-16T08:14:02.866Z"
+          "latest_snapshot_score": 16,
+          "market_history_score": 17,
+          "data_coverage": "FULL",
+          "interpretation_status": "comprehensive",
+          "coverage_note": "",
+          "source_count": 3,
+          "generated_at": "2026-12-16T20:33:39.347Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
-          "stock_return_1d": -1,
-          "benchmark_return_1d": -1,
-          "abnormal_return_1d": 0,
-          "stock_return_5d": -1,
-          "benchmark_return_5d": -1,
-          "abnormal_return_5d": 0,
+          "stock_return_1d": -0.006,
+          "benchmark_return_1d": 0.0121,
+          "abnormal_return_1d": -0.0181,
+          "stock_return_5d": -0.0318,
+          "benchmark_return_5d": -0.0384,
+          "abnormal_return_5d": 0.0066,
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
-        "news_count": 10,
+        "news_count": 8,
         "candidate_news_count": 20,
-        "relevant_news_count": 11,
-        "unique_relevant_news_count": 11,
+        "relevant_news_count": 8,
+        "unique_relevant_news_count": 8,
         "duplicate_news_count": 0,
-        "published_news_count": 10,
-        "excluded_news_count": 9,
+        "published_news_count": 8,
+        "excluded_news_count": 12,
         "items": [
           {
-            "id": "144637376",
-            "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-            "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539",
-            "published_at": "2026-12-16T05:40:00+00:00",
+            "id": "144644953",
+            "headline": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
+            "url": "https://finnhub.io/api/news?id=da795617f90dab53424b720e55257300ee0b221c7fce0015a69c013b17316979",
+            "published_at": "2026-12-16T19:37:48+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Amazon",
+              "AWS"
+            ]
+          },
+          {
+            "id": "144644954",
+            "headline": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
+            "url": "https://finnhub.io/api/news?id=d774040e923118045c1e21a51d7794e8d95556bc986aed6259a791877ba3c4d1",
+            "published_at": "2026-12-16T19:12:19+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "AMZN",
+              "Amazon"
+            ]
+          },
+          {
+            "id": "144644955",
+            "headline": "Thirty-Minute Delivery Reaches 300 Cities as Retailers Head Into the Holiday Finish",
+            "url": "https://finnhub.io/api/news?id=1a9e50e6345d756b2b8e9060f7bc84b24862d6d15eb6aafbe513eb22e99e42a2",
+            "published_at": "2026-12-16T18:35:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1783,49 +1744,36 @@
             ]
           },
           {
-            "id": "144634153",
-            "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
-            "url": "https://finnhub.io/api/news?id=3db15a1cdfa420f5427b115d94184097a8c8f18f0c1bc1c8366a0ab462691c40",
-            "published_at": "2026-12-16T02:56:41+00:00",
+            "id": "144644957",
+            "headline": "STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal",
+            "url": "https://finnhub.io/api/news?id=331939a646a4bc6b2957c60f09483ecfdfbf58503fe5df250a85609a05251cfe",
+            "published_at": "2026-12-16T17:58:42+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_headline",
             "matched_terms": [
-              "Amazon"
+              "AWS"
             ]
           },
           {
-            "id": "144628642",
-            "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-            "url": "https://finnhub.io/api/news?id=4e50a3854525852f785e688267481debdd14758c34f2f428e50ac2e0b53159c5",
-            "published_at": "2026-12-15T23:48:10+00:00",
+            "id": "144643702",
+            "headline": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
+            "url": "https://finnhub.io/api/news?id=41f3a89cab0317f379f4353f6a07ebaa22831d7e7827e61a7bcd398cf82b486f",
+            "published_at": "2026-12-16T17:19:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
             "relevance_basis": "issuer_term_in_summary",
             "matched_terms": [
-              "Amazon"
+              "AMZN"
             ]
           },
           {
-            "id": "144627878",
-            "headline": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
-            "url": "https://finnhub.io/api/news?id=87b8027e03365d78f18e6512904507390ff67876f28cecc85a9dfa4f0d6f629e",
-            "published_at": "2026-12-15T23:08:00+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_summary",
-            "matched_terms": [
-              "Amazon"
-            ]
-          },
-          {
-            "id": "144627879",
-            "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
-            "url": "https://finnhub.io/api/news?id=f58012afa50795561771776c59df5e309cfe5acb772ff82deea8b9d8ec94f9b7",
-            "published_at": "2026-12-15T23:07:05+00:00",
+            "id": "144643749",
+            "headline": "STMicro Takes On Coherent and Lumentum With Amazon Laser Deal",
+            "url": "https://finnhub.io/api/news?id=c31905423e90da44495d98d98ea52591a5ccd7e2a370b64d8728df6bc83ee4ec",
+            "published_at": "2026-12-16T17:14:24+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1835,10 +1783,10 @@
             ]
           },
           {
-            "id": "144627880",
-            "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-            "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
-            "published_at": "2026-12-15T22:50:56+00:00",
+            "id": "144644956",
+            "headline": "Cathie Wood Is Trimming Amazon at About Half Its 5-Year Average P/E. Is She Missing Something?",
+            "url": "https://finnhub.io/api/news?id=6118d5e6a71814f536d016fc9b8cdf353ddb689263ee9189658998d89b346a1b",
+            "published_at": "2026-12-16T16:34:32+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1848,49 +1796,10 @@
             ]
           },
           {
-            "id": "144632005",
-            "headline": "Cipher Digital Is the Real Winner in Nvidia’s 364-Day Deal With Amazon",
-            "url": "https://finnhub.io/api/news?id=0cfa400bca32ef9e7c197496c3bdf0dceb60a6ba2b6c3cc8b1e1c8ad60649ed2",
-            "published_at": "2026-12-15T22:39:13+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Amazon"
-            ]
-          },
-          {
-            "id": "144627877",
-            "headline": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
-            "url": "https://finnhub.io/api/news?id=2bdc2ad12f5e2e23d2bbe2091189e785eb426a51cebbbaa80adc658c34be3642",
-            "published_at": "2026-12-15T22:17:45+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Amazon"
-            ]
-          },
-          {
-            "id": "144627881",
-            "headline": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
-            "url": "https://finnhub.io/api/news?id=a8bc0f59c2cae00178963cdda3735b1c0bf57e6bd80d11509c5b4dd2a9d78fd0",
-            "published_at": "2026-12-15T21:40:00+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Amazon"
-            ]
-          },
-          {
-            "id": "144626961",
-            "headline": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027",
-            "url": "https://finnhub.io/api/news?id=e74e65cbb8130825bf19c22c099651a426d435489638248ecd621f6f7e7f1861",
-            "published_at": "2026-12-15T21:24:01+00:00",
+            "id": "144643751",
+            "headline": "Cosmos Health's U.K. E-Commerce Sales Surpass $2.5 Million in 2026 YTD, Up More Than 85% Versus FY2025, Driven by Amazon and eBay",
+            "url": "https://finnhub.io/api/news?id=bc10cde0703a01c44de8347331e3e14cc37c79b74da882445d897c8c89da06ce",
+            "published_at": "2026-12-16T16:00:00+00:00",
             "source": "finnhub",
             "ai_risk_label": "Low",
             "ai_risk_score": 15,
@@ -1901,12 +1810,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-16T08:14:02.866Z",
-      "last_attempt_status": "partial",
-      "last_attempt_errors": [
-        "market-snapshots: market-snapshots[AMZN] non-JSON: HTTP 500; content-type=text/plain; charset=utf-8; body=Internal Server Error"
-      ],
+      "last_attempt_at": "2026-12-16T20:33:39.347Z",
+      "last_attempt_status": "success",
+      "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-16T20:33:39.347Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 16,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-16T08:14:02.866Z",
           "refresh_status": "partial",
@@ -1959,16 +1876,6 @@
         },
         {
           "fetched_at": "2026-12-12T12:53:41.987Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 15,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
-        },
-        {
-          "fetched_at": "2026-12-11T22:37:38.560Z",
           "refresh_status": "success",
           "summary": {
             "signal_level": "low",
