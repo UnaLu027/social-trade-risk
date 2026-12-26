@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T03:45:23.953Z",
+  "generated_at": "2026-12-26T12:04:31.675Z",
   "refresh_status": "success",
   "symbols": {
     "GME": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:24.136Z",
+        "fetched_at": "2026-12-26T12:04:31.969Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -17,7 +17,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:24.136Z"
+          "generated_at": "2026-12-26T12:04:31.969Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -158,10 +158,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:24.136Z",
+      "last_attempt_at": "2026-12-26T12:04:31.969Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:31.969Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 20,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:24.136Z",
           "refresh_status": "success",
@@ -221,22 +231,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:19.327Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 21,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "TSLA": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:25.274Z",
+        "fetched_at": "2026-12-26T12:04:33.107Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -249,7 +249,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:25.274Z"
+          "generated_at": "2026-12-26T12:04:33.107Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -264,12 +264,52 @@
         },
         "news_count": 10,
         "candidate_news_count": 20,
-        "relevant_news_count": 15,
-        "unique_relevant_news_count": 15,
+        "relevant_news_count": 13,
+        "unique_relevant_news_count": 13,
         "duplicate_news_count": 0,
         "published_news_count": 10,
-        "excluded_news_count": 5,
+        "excluded_news_count": 7,
         "items": [
+          {
+            "id": "144883635",
+            "headline": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+            "url": "https://finnhub.io/api/news?id=62cc119e2a07620ac7c3f7745a62b4cbeedc4bdacf9c3d763f3f1ff2455f841c",
+            "published_at": "2026-12-26T03:08:25+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "TSLA",
+              "Tesla"
+            ]
+          },
+          {
+            "id": "144883637",
+            "headline": "Lucid sends Elon Musk a 35,000-car message",
+            "url": "https://finnhub.io/api/news?id=d66f6dc4a52447687194c59d58412f58a39365c0c04ab35a2cd656f9cf121818",
+            "published_at": "2026-12-26T03:03:00+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_summary",
+            "matched_terms": [
+              "Tesla"
+            ]
+          },
+          {
+            "id": "144883636",
+            "headline": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+            "url": "https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f",
+            "published_at": "2026-12-26T02:30:07+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Tesla"
+            ]
+          },
           {
             "id": "144879402",
             "headline": "Tesla's new $29,990 car comes with an expensive catch",
@@ -360,52 +400,23 @@
             "matched_terms": [
               "Tesla"
             ]
-          },
-          {
-            "id": "144873121",
-            "headline": "Uber founder sends Elon Musk a rare message",
-            "url": "https://finnhub.io/api/news?id=4fffb94cc90b19bd5ed83d53e73b7a5ef7cd939289fc525ed9008c894ab28135",
-            "published_at": "2026-12-25T02:37:00+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_summary",
-            "matched_terms": [
-              "Tesla"
-            ]
-          },
-          {
-            "id": "144873122",
-            "headline": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-            "url": "https://finnhub.io/api/news?id=fcf6d57e9a197acd13f9d91503a8d6a91d905c4dd5a494d818afcfbe60382429",
-            "published_at": "2026-12-25T01:30:04+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Tesla"
-            ]
-          },
-          {
-            "id": "144867263",
-            "headline": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
-            "url": "https://finnhub.io/api/news?id=ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869",
-            "published_at": "2026-12-24T21:45:20+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Tesla"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:25.274Z",
+      "last_attempt_at": "2026-12-26T12:04:33.107Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:33.107Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 20,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:25.274Z",
           "refresh_status": "success",
@@ -465,22 +476,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:20.129Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 21,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "AAPL": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:25.948Z",
+        "fetched_at": "2026-12-26T12:04:33.927Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -493,7 +494,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:25.948Z"
+          "generated_at": "2026-12-26T12:04:33.927Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -514,6 +515,19 @@
         "published_news_count": 10,
         "excluded_news_count": 10,
         "items": [
+          {
+            "id": "144883624",
+            "headline": "Apple shoppers face a surprising deadline after Christmas",
+            "url": "https://finnhub.io/api/news?id=63a169a2ec138123ba36da7dcd9a916e5b850c0e1d3de4fa126242f143c0e7f1",
+            "published_at": "2026-12-26T02:37:00+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Apple"
+            ]
+          },
           {
             "id": "144879426",
             "headline": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
@@ -632,26 +646,23 @@
               "AAPL",
               "Apple"
             ]
-          },
-          {
-            "id": "144866356",
-            "headline": "Apple reclaims title as most valuable company, re-approaches $5T",
-            "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c",
-            "published_at": "2026-12-24T18:24:43+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Apple"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:25.948Z",
+      "last_attempt_at": "2026-12-26T12:04:33.927Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:33.927Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 21,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:25.948Z",
           "refresh_status": "success",
@@ -711,22 +722,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:20.987Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 21,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "AMC": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:26.777Z",
+        "fetched_at": "2026-12-26T12:04:34.721Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -739,7 +740,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:26.777Z"
+          "generated_at": "2026-12-26T12:04:34.721Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -892,10 +893,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:26.777Z",
+      "last_attempt_at": "2026-12-26T12:04:34.721Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:34.721Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 24,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:26.777Z",
           "refresh_status": "success",
@@ -955,22 +966,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:22.021Z",
-          "refresh_status": "partial",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 21,
-            "data_coverage": "PARTIAL",
-            "interpretation_status": "preliminary"
-          }
         }
       ]
     },
     "NVDA": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:27.536Z",
+        "fetched_at": "2026-12-26T12:04:35.441Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -983,7 +984,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:27.536Z"
+          "generated_at": "2026-12-26T12:04:35.441Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -1004,6 +1005,45 @@
         "published_news_count": 5,
         "excluded_news_count": 15,
         "items": [
+          {
+            "id": "144885826",
+            "headline": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+            "url": "https://finnhub.io/api/news?id=0c955c9560859ce559d0427f5119c3f7fe66baa31004b9cd02cbb24762d6a95a",
+            "published_at": "2026-12-26T08:50:01+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "NVIDIA"
+            ]
+          },
+          {
+            "id": "144885827",
+            "headline": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+            "url": "https://finnhub.io/api/news?id=ddc018b939de860c92a4f85e25cd9c1949c79ddac8d34f60cca19a5ab4490b45",
+            "published_at": "2026-12-26T06:00:00+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "NVIDIA"
+            ]
+          },
+          {
+            "id": "144884669",
+            "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+            "url": "https://finnhub.io/api/news?id=b02251761741efbb464c47d4f816b0ee1c3d66b0b0fc50a3db11b57e74e6f34b",
+            "published_at": "2026-12-26T05:24:02+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "NVIDIA"
+            ]
+          },
           {
             "id": "144882820",
             "headline": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
@@ -1029,52 +1069,23 @@
             "matched_terms": [
               "NVIDIA"
             ]
-          },
-          {
-            "id": "144880202",
-            "headline": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-            "url": "https://finnhub.io/api/news?id=f2f287c487c04d08b89c88d9ce9293470e20c3b7ae11480403de77c3a64a585c",
-            "published_at": "2026-12-25T20:28:02+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "NVIDIA"
-            ]
-          },
-          {
-            "id": "144880204",
-            "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-            "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560",
-            "published_at": "2026-12-25T20:09:45+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "NVIDIA"
-            ]
-          },
-          {
-            "id": "144879389",
-            "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
-            "url": "https://finnhub.io/api/news?id=a79d638bf7e06bd120c486f83ac8d57d35759fedce9d9dda713b07ba5b01e86e",
-            "published_at": "2026-12-25T18:36:31+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "NVIDIA"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:27.536Z",
+      "last_attempt_at": "2026-12-26T12:04:35.441Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:35.441Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 25,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:27.536Z",
           "refresh_status": "success",
@@ -1134,22 +1145,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:23.036Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 34,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "MSFT": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:28.208Z",
+        "fetched_at": "2026-12-26T12:04:36.093Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -1162,7 +1163,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:28.208Z"
+          "generated_at": "2026-12-26T12:04:36.093Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -1304,10 +1305,20 @@
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:28.208Z",
+      "last_attempt_at": "2026-12-26T12:04:36.093Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:36.093Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 20,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:28.208Z",
           "refresh_status": "success",
@@ -1367,22 +1378,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:23.849Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 22,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
         }
       ]
     },
     "META": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:28.901Z",
+        "fetched_at": "2026-12-26T12:04:36.821Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -1395,7 +1396,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:28.901Z"
+          "generated_at": "2026-12-26T12:04:36.821Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -1408,14 +1409,55 @@
           "interpretation": "neutral",
           "data_quality": "computed_from_market_history"
         },
-        "news_count": 7,
+        "news_count": 9,
         "candidate_news_count": 20,
-        "relevant_news_count": 7,
-        "unique_relevant_news_count": 7,
+        "relevant_news_count": 9,
+        "unique_relevant_news_count": 9,
         "duplicate_news_count": 0,
-        "published_news_count": 7,
-        "excluded_news_count": 13,
+        "published_news_count": 9,
+        "excluded_news_count": 11,
         "items": [
+          {
+            "id": "144885834",
+            "headline": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+            "url": "https://finnhub.io/api/news?id=6b78d742a65bc298d62c74611f0e032d870ca12a64363d421c61b204e0601fdc",
+            "published_at": "2026-12-26T09:16:50+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Meta"
+            ]
+          },
+          {
+            "id": "144884674",
+            "headline": "What Does Meta Platforms (META) Dutch Smart Glasses Ban Mean For AI?",
+            "url": "https://finnhub.io/api/news?id=a07d3f3d67f1559d0af795a76b7551fa2e92eb9d18878d223617592e1f708ae3",
+            "published_at": "2026-12-26T04:09:54+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "META",
+              "Meta Platforms",
+              "Meta"
+            ]
+          },
+          {
+            "id": "144885135",
+            "headline": "The Long-Term Strong Buy Bull Case For Meta",
+            "url": "https://finnhub.io/api/news?id=5c6540cd89d98bda83ce3105a9344c7403814ec20827842068fd348e977c2f92",
+            "published_at": "2026-12-26T02:11:12+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Meta"
+            ]
+          },
           {
             "id": "144877242",
             "headline": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
@@ -1493,26 +1535,23 @@
             "matched_terms": [
               "Meta"
             ]
-          },
-          {
-            "id": "144865544",
-            "headline": "Worrying News For Meta Stock Fans",
-            "url": "https://finnhub.io/api/news?id=6329d14b01a3a6de70c95c308f55f8742ecba1b207e762cd7313d2bfc511f43e",
-            "published_at": "2026-12-24T17:37:40+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "Meta"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:28.901Z",
+      "last_attempt_at": "2026-12-26T12:04:36.821Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:36.821Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 19,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:28.901Z",
           "refresh_status": "success",
@@ -1572,22 +1611,12 @@
             "data_coverage": "FULL",
             "interpretation_status": "comprehensive"
           }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:24.753Z",
-          "refresh_status": "partial",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 20,
-            "data_coverage": "PARTIAL",
-            "interpretation_status": "preliminary"
-          }
         }
       ]
     },
     "AMZN": {
       "latest": {
-        "fetched_at": "2026-12-26T03:45:29.583Z",
+        "fetched_at": "2026-12-26T12:04:37.548Z",
         "refresh_status": "success",
         "fetch_errors": [],
         "summary": {
@@ -1600,7 +1629,7 @@
           "interpretation_status": "comprehensive",
           "coverage_note": "",
           "source_count": 3,
-          "generated_at": "2026-12-26T03:45:29.583Z"
+          "generated_at": "2026-12-26T12:04:37.548Z"
         },
         "abnormal_return": {
           "benchmark_symbol": "SPY",
@@ -1621,6 +1650,19 @@
         "published_news_count": 10,
         "excluded_news_count": 10,
         "items": [
+          {
+            "id": "144884671",
+            "headline": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+            "url": "https://finnhub.io/api/news?id=c2dec3e9fd674e87036a88a2b0f847d666e95c543ce998e25917601165e54f52",
+            "published_at": "2026-12-26T05:10:35+00:00",
+            "source": "finnhub",
+            "ai_risk_label": "Low",
+            "ai_risk_score": 15,
+            "relevance_basis": "issuer_term_in_headline",
+            "matched_terms": [
+              "Amazon"
+            ]
+          },
           {
             "id": "144880887",
             "headline": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
@@ -1738,26 +1780,23 @@
             "matched_terms": [
               "Amazon"
             ]
-          },
-          {
-            "id": "144876267",
-            "headline": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-            "url": "https://finnhub.io/api/news?id=ac8355e0ee75d89151cdcb9bb4f0a2f90a9d560da17627caa576edba6ef72bc4",
-            "published_at": "2026-12-25T10:12:39+00:00",
-            "source": "finnhub",
-            "ai_risk_label": "Low",
-            "ai_risk_score": 15,
-            "relevance_basis": "issuer_term_in_headline",
-            "matched_terms": [
-              "AWS"
-            ]
           }
         ]
       },
-      "last_attempt_at": "2026-12-26T03:45:29.583Z",
+      "last_attempt_at": "2026-12-26T12:04:37.548Z",
       "last_attempt_status": "success",
       "last_attempt_errors": [],
       "history": [
+        {
+          "fetched_at": "2026-12-26T12:04:37.548Z",
+          "refresh_status": "success",
+          "summary": {
+            "signal_level": "low",
+            "combined_score": 20,
+            "data_coverage": "FULL",
+            "interpretation_status": "comprehensive"
+          }
+        },
         {
           "fetched_at": "2026-12-26T03:45:29.583Z",
           "refresh_status": "success",
@@ -1810,16 +1849,6 @@
         },
         {
           "fetched_at": "2026-12-24T12:55:50.760Z",
-          "refresh_status": "success",
-          "summary": {
-            "signal_level": "low",
-            "combined_score": 21,
-            "data_coverage": "FULL",
-            "interpretation_status": "comprehensive"
-          }
-        },
-        {
-          "fetched_at": "2026-12-24T04:00:25.533Z",
           "refresh_status": "success",
           "summary": {
             "signal_level": "low",
